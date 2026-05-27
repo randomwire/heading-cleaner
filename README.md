@@ -3,9 +3,9 @@
 Scan WordPress posts and pages for broken heading hierarchies and safely rewrite them back to a correct H2-first outline.
 
 - **Requires:** WordPress 6.0+, PHP 7.4+
-- **Tested up to:** WordPress 6.5
+- **Tested up to:** WordPress 7.0
 - **Stable tag:** 0.2.0
-- **License:** GPLv2 or later
+- **License:** GPL-2.0-or-later
 
 ## Description
 

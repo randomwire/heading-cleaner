@@ -1,11 +1,12 @@
 === Heading Cleaner ===
-Contributors: davidgilbert
+Contributors: randomwire
+Donate link: https://ko-fi.com/randomwire
 Tags: headings, accessibility, a11y, gutenberg, seo
 Requires at least: 6.0
-Tested up to: 6.5
+Tested up to: 7.0
 Requires PHP: 7.4
 Stable tag: 0.2.0
-License: GPLv2 or later
+License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Scan posts and pages for broken heading hierarchies and safely rewrite them back to a correct H2-first outline.

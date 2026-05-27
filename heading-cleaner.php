@@ -1,12 +1,15 @@
 <?php
 /**
  * Plugin Name:       Heading Cleaner
+ * Plugin URI:        https://github.com/randomwire/heading-cleaner
  * Description:       Scan posts and pages for broken heading hierarchies (e.g. H4 used in place of H2) and safely rewrite them back to a correct H2-first outline. Supports Gutenberg block content and Classic/HTML content. Every change creates a WordPress revision so it can be rolled back.
  * Version:           0.2.0
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            David Gilbert
+ * Author URI:        https://randomwire.com
  * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       heading-cleaner
  */
 
