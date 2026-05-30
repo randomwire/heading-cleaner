@@ -17,6 +17,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
+require_once __DIR__ . '/includes/updater.php';
+randomwire_init_github_updater( __FILE__ );
+
 define( 'HEADING_CLEANER_VERSION', '0.2.0' );
 define( 'HEADING_CLEANER_FILE', __FILE__ );
 define( 'HEADING_CLEANER_DIR', plugin_dir_path( __FILE__ ) );
