@@ -3,9 +3,9 @@ Contributors: randomwire
 Donate link: https://ko-fi.com/randomwire
 Tags: headings, accessibility, a11y, gutenberg, seo
 Requires at least: 6.0
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.2.0
+Stable tag: 0.2.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,6 +47,11 @@ No. Reusable blocks (`core/block`) and FSE templates are flagged but not rewritt
 Headings emitted by page builders live outside `post_content` in a form this plugin cannot safely rewrite, so they are ignored.
 
 == Changelog ==
+
+= 0.2.1 =
+* Updated the bundled Plugin Update Checker library to 6.0 (newer Markdown parser for release notes, a security precaution).
+* Tested with WordPress 7.1.
+* Packaging uses the current shared build script.
 
 = 0.2.0 =
 * Link the post ID in each row to the live post (or preview URL for drafts).
